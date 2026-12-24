@@ -32,4 +32,4 @@ It only receives, apart from sending SSTV pictures through a connected amateur t
 
 SkerrySDR is based on [AuRX](https://github.com/Ray-GM0OTB/AuRX) by GM0OTB. Most of the code is his work and his copyright. The speech codecs are a translation of [mbelib](https://github.com/szechyjs/mbelib), whose author warns that they may be covered by patents. The RTL-SDR driver is from [rtl-sdr-blog](https://github.com/rtlsdrblog/rtl-sdr-blog), under the GNU General Public License.
 
-Version 20261224.1330. SHA-256 of the installer: `b2fa06c611c570709ebe62b52987259b08e30e2937d9247ddc78987e300a1a6b`
+Version 20261224.1700. SHA-256 of the installer: `3734fbeb654b15158d15569b54a1823072aed6f45ab8f48411266a0b8e82d647`
