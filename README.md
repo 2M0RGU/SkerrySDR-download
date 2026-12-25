@@ -23,6 +23,8 @@ To update, download it again and run it over the top. To remove it, use Settings
 - FM, AM, SSB and CW, with a spectrum and waterfall
 - DMR, D-STAR, Fusion and P25 speech
 - NAVTEX, weather charts, ships, aircraft, FT8, SSTV, APRS and many others
+- For radio amateurs: a repeater finder, live DX, SOTA and POTA spots, and satellite passes
+- Noise reduction, and a notch for whistles
 - A time machine: click a call on the waterfall that you missed, and hear it
 - A rescue map, with an alarm for distress calls and beacons (a hobby aid: never rely on it for safety)
 - A distress scan of 121.5 MHz, 406 MHz, AIS and DSC
@@ -35,4 +37,4 @@ It only receives, apart from sending SSTV pictures through a connected amateur t
 
 SkerrySDR is based on [AuRX](https://github.com/Ray-GM0OTB/AuRX) by GM0OTB. Most of the code is his work and his copyright. The speech codecs are a translation of [mbelib](https://github.com/szechyjs/mbelib), whose author warns that they may be covered by patents. The RTL-SDR driver is from [rtl-sdr-blog](https://github.com/rtlsdrblog/rtl-sdr-blog), under the GNU General Public License.
 
-Version 20261224.2250. SHA-256 of the installer: `79d36853c10c1a5f6216a2b7ba7ecada36e171d3bad018e85676717bb9d36295`
+Version 20261225.1430. SHA-256 of the installer: `ad8a5a295b380677110992b9941ba57663f8da6d8045b2d6a38519a610019340`
