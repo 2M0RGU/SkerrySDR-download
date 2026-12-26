@@ -28,6 +28,7 @@ To update, download it again and run it over the top. To remove it, use Settings
 - Noise reduction, and a notch for whistles
 - A time machine: click a call on the waterfall that you missed, and hear it
 - A rescue map, with an alarm for distress calls and beacons, and an email to you if you want one (a hobby aid: never rely on it for safety)
+- An Auto button that chooses the mode for you, by frequency and then by listening
 - A distress scan of 121.5 MHz, 406 MHz, AIS and DSC
 - Five scan banks, and dual and tri watch
 - Recording, memories and maps
@@ -38,4 +39,4 @@ It only receives, apart from sending SSTV pictures through a connected amateur t
 
 SkerrySDR is based on [AuRX](https://github.com/Ray-GM0OTB/AuRX) by GM0OTB. Most of the code is his work and his copyright. The speech codecs are a translation of [mbelib](https://github.com/szechyjs/mbelib), whose author warns that they may be covered by patents. The RTL-SDR driver is from [rtl-sdr-blog](https://github.com/rtlsdrblog/rtl-sdr-blog), under the GNU General Public License.
 
-Version 20261226.1040. SHA-256 of the installer: `1de320c617f99bafdd60d027d456ad263392e5f40f088d3a923874cb1f605065`
+Version 20261226.1545. SHA-256 of the installer: `3bee2f16f44644be6e981455281874da2539bca859a3c3a6f0ea6e34f3e15c1b`
