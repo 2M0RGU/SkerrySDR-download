@@ -41,6 +41,7 @@ An RTL-SDR dongle needs no driver, but it does need macOS 15 on an Apple chip, o
 - A warning, by email too if you like, when the radio stops hearing
 - Tells you when there is a newer version
 - Two radios at once: a second dongle, or a SpyServer
+- An SDRplay RSP on another computer, through SDRconnect
 - Aircraft and ships from your own FR24 or MarineTraffic receiver, on the same map
 - A rescue map, with an alarm for distress calls and beacons, and an email to you if you want one (a hobby aid: never rely on it for safety)
 - An Auto button that chooses the mode for you, by frequency and then by listening
@@ -68,6 +69,6 @@ It asks you to choose a password, sets SkerrySDR to start with the Pi, and tells
 
 ## Version
 
-Version 20261227.1610. SHA-256 of the installer: `88e2716fa6de526ee6231205f841e36b92d9c4781b3f5fcf4fd768c703276a05`
+Version 20261227.1650. SHA-256 of the installer: `974cc54f212a706b012db18fbe56131955fb2e1fb68c263e9fe72b768436b4ce`
 
-New in this version: a first version for Macs. Nothing else has changed.
+New in this version: an SDRplay can be used through SDRconnect, and the S-meter and squelch now read properly on a SpyServer.
