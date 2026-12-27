@@ -57,6 +57,6 @@ It asks you to choose a password, sets SkerrySDR to start with the Pi, and tells
 
 ## Version
 
-Version 20261227.1430. SHA-256 of the installer: `f488fd2fd7d4a9ad882a5f0464d4619a34cceb11c3d8a9db5acc84a0c45fa430`
+Version 20261227.1450. SHA-256 of the installer: `84621edd25e857b0599edefd88df896620e3b8f4eb75922f8e529055aca9315d`
 
-New in this version: a tidier right-hand side, with one job to each tab.
+New in this version: Memories, Heard, Scan and Recordings are now tabs down the right-hand edge that open and close.
