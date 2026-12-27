@@ -69,6 +69,6 @@ It asks you to choose a password, sets SkerrySDR to start with the Pi, and tells
 
 ## Version
 
-Version 20261227.1830. SHA-256 of the installer: `3de93af88c619f6f7d779d019401a96a2822e28d9e5c94a1f71d6202bc1db057`
+Version 20261227.2045. SHA-256 of the installer: `c55882137a250791fe880f2678250b8eeb7218bf9146927ddc4e158f763bbea2`
 
-New in this version: M17 and FreeDV speech work on Windows with nothing else to install, SSTV pictures lock on better (thanks to GM0OTB's fix), and SSTV can pick the mode by itself.
+New in this version: the time machine can now keep anything from 25 kHz to 1 MHz around the dial (Heard, Options, Cover).
