@@ -8,7 +8,9 @@ A radio receiver for Windows 10 and 11 (64-bit). It works with an RTL-SDR dongle
 
 ![SkerrySDR's main window](screenshot.png)
 
-## To install it
+**On a Mac:** [download the Mac version](https://github.com/2M0RGU/SkerrySDR-download/raw/main/SkerrySDR-Mac.dmg). It is an early version, for macOS 13 or later, with an Apple or Intel chip. See [On a Mac](#on-a-mac).
+
+## To install it on Windows
 
 1. Download the file and open it. Windows warns you because it isn't signed: choose **More info**, then **Run anyway**.
 2. Wait a minute or two. The first time, it needs the internet.
@@ -17,6 +19,15 @@ A radio receiver for Windows 10 and 11 (64-bit). It works with an RTL-SDR dongle
 An RTL-SDR also needs its driver, once: run [Zadig](https://zadig.akeo.ie), choose Options, then List All Devices, pick "Bulk-In, Interface (Interface 0)" and install WinUSB. An SDRplay needs the [SDRplay API](https://www.sdrplay.com/api/).
 
 To update, download it again and run it over the top. To remove it, use Settings, then Apps, in Windows.
+
+## On a Mac
+
+1. Open the file you downloaded, and drag SkerrySDR onto the Applications folder.
+2. Open SkerrySDR from Applications. macOS says it can't check it, because it isn't signed by a registered Apple developer. Press **Done**, not **Move to Bin**.
+3. Open **System Settings**, then **Privacy & Security**, scroll down to the line about SkerrySDR and press **Open Anyway**.
+4. The first time, it sets itself up. That takes a few minutes and needs the internet.
+
+An RTL-SDR dongle needs no driver, but it does need macOS 15 on an Apple chip, or macOS 14 on Intel. An SDRplay needs the [SDRplay API](https://www.sdrplay.com/api/). The file "Read me first" in the download says how to remove it.
 
 ## What it does
 
@@ -57,6 +68,6 @@ It asks you to choose a password, sets SkerrySDR to start with the Pi, and tells
 
 ## Version
 
-Version 20261227.1450. SHA-256 of the installer: `84621edd25e857b0599edefd88df896620e3b8f4eb75922f8e529055aca9315d`
+Version 20261227.1610. SHA-256 of the installer: `88e2716fa6de526ee6231205f841e36b92d9c4781b3f5fcf4fd768c703276a05`
 
-New in this version: Memories, Heard, Scan and Recordings are now tabs down the right-hand edge that open and close.
+New in this version: a first version for Macs. Nothing else has changed.
