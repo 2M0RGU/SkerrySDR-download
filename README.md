@@ -32,7 +32,8 @@ To update, download it again and run it over the top. To remove it, use Settings
 - A rescue map, with an alarm for distress calls and beacons, and an email to you if you want one (a hobby aid: never rely on it for safety)
 - An Auto button that chooses the mode for you, by frequency and then by listening
 - A distress scan of 121.5 MHz, 406 MHz, AIS and DSC
-- Five scan banks, and dual and tri watch
+- Five scan banks: three for your own channels, one with the UK marine channels and one with Scottish aviation. Also dual and tri watch
+- In the UK, check that you are entitled to listen before using the marine and aviation banks
 - Recording, memories and maps
 
 It only receives, apart from sending SSTV pictures through a connected amateur transceiver. The rules on what you may listen to differ between countries, so check yours.
@@ -54,4 +55,4 @@ It asks you to choose a password, sets SkerrySDR to start with the Pi, and tells
 
 ## Version
 
-Version 20261227.1100. SHA-256 of the installer: `b093c0f7803f01c15f8f0045d565c743848f620be89726a0097483af9021ec5b`
+Version 20261227.1130. SHA-256 of the installer: `7805b8d1ef107d200ac428bba368e115ed4c242deaf01e3043b1a5bb41a3bbf6`
