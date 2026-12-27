@@ -57,6 +57,6 @@ It asks you to choose a password, sets SkerrySDR to start with the Pi, and tells
 
 ## Version
 
-Version 20261227.1210. SHA-256 of the installer: `5bef71219f646b553604674989ce5f10f08ec59395adcf12050644f57784d9f3`
+Version 20261227.1430. SHA-256 of the installer: `f488fd2fd7d4a9ad882a5f0464d4619a34cceb11c3d8a9db5acc84a0c45fa430`
 
-New in this version: SkerrySDR tells you when there is a newer version, and warns you if the radio stops hearing.
+New in this version: a tidier right-hand side, with one job to each tab.
