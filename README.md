@@ -39,4 +39,17 @@ It only receives, apart from sending SSTV pictures through a connected amateur t
 
 SkerrySDR is based on [AuRX](https://github.com/Ray-GM0OTB/AuRX) by GM0OTB. Most of the code is his work and his copyright. The speech codecs are a translation of [mbelib](https://github.com/szechyjs/mbelib), whose author warns that they may be covered by patents. The RTL-SDR driver is from [rtl-sdr-blog](https://github.com/rtlsdrblog/rtl-sdr-blog), under the GNU General Public License.
 
-Version 20261226.1545. SHA-256 of the installer: `3bee2f16f44644be6e981455281874da2539bca859a3c3a6f0ea6e34f3e15c1b`
+## On a Raspberry Pi, for an iPad or phone
+
+For a Raspberry Pi 4 or 5 with 64-bit Raspberry Pi OS (Bookworm or later). On the Pi, one line at a time:
+
+```
+curl -fLO https://github.com/2M0RGU/SkerrySDR-download/raw/main/install-pi.sh
+bash install-pi.sh
+```
+
+It asks you to choose a password, sets SkerrySDR to start with the Pi, and tells you the address to open. Run the same two lines to update. It works on your home network, or from anywhere over a private network such as Tailscale. Don't forward its port on your router.
+
+## For Windows
+
+Version 20261227.0950. SHA-256 of the installer: `93c25755d05147f32ae81fb6f0b3210f2ebbafd5f511b7ba63fa2f69b1077ed1`
