@@ -50,6 +50,6 @@ bash install-pi.sh
 
 It asks you to choose a password, sets SkerrySDR to start with the Pi, and tells you the address to open. Run the same two lines to update. It works on your home network, or from anywhere over a private network such as Tailscale. Don't forward its port on your router.
 
-## For Windows
+## Version
 
 Version 20261227.0950. SHA-256 of the installer: `93c25755d05147f32ae81fb6f0b3210f2ebbafd5f511b7ba63fa2f69b1077ed1`
