@@ -54,7 +54,7 @@ It only receives, apart from sending SSTV pictures through a connected amateur t
 
 ## Thanks
 
-SkerrySDR is based on [AuRX](https://github.com/Ray-GM0OTB/AuRX) by GM0OTB. Most of the code is his work and his copyright. The speech codecs are a translation of [mbelib](https://github.com/szechyjs/mbelib), whose author warns that they may be covered by patents. The RTL-SDR driver is from [rtl-sdr-blog](https://github.com/rtlsdrblog/rtl-sdr-blog), under the GNU General Public License.
+SkerrySDR began as a modified copy of [AuRX](https://github.com/Ray-GM0OTB/AuRX) by GM0OTB. Much of the code is his work and his copyright, used with his permission. The speech codecs are a translation of [mbelib](https://github.com/szechyjs/mbelib), whose author warns that they may be covered by patents. The RTL-SDR driver is from [rtl-sdr-blog](https://github.com/rtlsdrblog/rtl-sdr-blog), under the GNU General Public License. M17 and FreeDV use [Codec 2](https://github.com/drowe67/codec2), under the GNU Lesser General Public License 2.1.
 
 ## On a Raspberry Pi, for an iPad or phone
 
@@ -69,6 +69,6 @@ It asks you to choose a password, sets SkerrySDR to start with the Pi, and tells
 
 ## Version
 
-Version 20261227.1650. SHA-256 of the installer: `974cc54f212a706b012db18fbe56131955fb2e1fb68c263e9fe72b768436b4ce`
+Version 20261227.1830. SHA-256 of the installer: `3de93af88c619f6f7d779d019401a96a2822e28d9e5c94a1f71d6202bc1db057`
 
-New in this version: an SDRplay can be used through SDRconnect, and the S-meter and squelch now read properly on a SpyServer.
+New in this version: M17 and FreeDV speech work on Windows with nothing else to install, SSTV pictures lock on better (thanks to GM0OTB's fix), and SSTV can pick the mode by itself.
