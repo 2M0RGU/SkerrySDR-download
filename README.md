@@ -27,6 +27,8 @@ To update, download it again and run it over the top. To remove it, use Settings
 - For radio amateurs: a repeater finder, live DX, SOTA and POTA spots, and satellite passes
 - Noise reduction, and a notch for whistles
 - A time machine: click a call on the waterfall that you missed, and hear it
+- A warning, by email too if you like, when the radio stops hearing
+- Tells you when there is a newer version
 - Two radios at once: a second dongle, or a SpyServer
 - Aircraft and ships from your own FR24 or MarineTraffic receiver, on the same map
 - A rescue map, with an alarm for distress calls and beacons, and an email to you if you want one (a hobby aid: never rely on it for safety)
@@ -55,4 +57,6 @@ It asks you to choose a password, sets SkerrySDR to start with the Pi, and tells
 
 ## Version
 
-Version 20261227.1130. SHA-256 of the installer: `7805b8d1ef107d200ac428bba368e115ed4c242deaf01e3043b1a5bb41a3bbf6`
+Version 20261227.1210. SHA-256 of the installer: `5bef71219f646b553604674989ce5f10f08ec59395adcf12050644f57784d9f3`
+
+New in this version: SkerrySDR tells you when there is a newer version, and warns you if the radio stops hearing.
