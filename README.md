@@ -71,6 +71,6 @@ It asks you to choose a password, sets SkerrySDR to start with the Pi, and tells
 
 ## Version
 
-Version 20261228.1900. SHA-256 of the installer: `5eba1ee7eb0b809b4a1cf120f0cb8c58384c3c5c28ccf01dd66e975029abcddd`
+Version 20261228.1915. SHA-256 of the installer: `5d80ca5b89eff1faba59d8787eb3acfdf2220d434838664d9fbb0ae6e67d14b3`
 
-New in this version: the first part of the engine rewrite (settings, DMR name lookups and the scanner). It works just as before, and DMR names from the downloaded list now always load. To go back to the earlier parts, untick Use the rewritten engine parts in Settings.
+New in this version: the second part of the engine rewrite (the radio sources, IQ recording and playback, and the demo band). It works just as before. To go back to the earlier parts, untick Use the rewritten engine parts in Settings.
