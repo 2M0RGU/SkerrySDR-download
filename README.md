@@ -71,6 +71,6 @@ It asks you to choose a password, sets SkerrySDR to start with the Pi, and tells
 
 ## Version
 
-Version 20261228.1130. SHA-256 of the installer: `8d8367e70326affc30beda544963443c2acb4f4b07fed0bc11e5955ff8aa6478`
+Version 20261228.1240. SHA-256 of the installer: `80a45534fa7daf5d771da1caee34ccb972ff3543df7bb06be3406e0224f1c27c`
 
-New in this version: a map of the repeaters you hear, an alert when a band opens, a 24-hour chart of busy channels, the DMR talker's name beside the frequency, and ship names on DSC calls (Ham, Heard map and Activity).
+New in this version: the time machine sorts each call into voice, digital, data or other, and shows only voice and digital to start with, with a squelch for weak ones (Heard, Options).
