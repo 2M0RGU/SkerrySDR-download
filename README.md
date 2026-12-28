@@ -2,6 +2,8 @@
 
 # SkerrySDR
 
+By 2M0RGU.
+
 A radio receiver for Windows 10 and 11 (64-bit). It works with an RTL-SDR dongle, an SDRplay, or other people's radios over the internet through SpyServer. With no radio at all, try the built-in demo.
 
 ## [Download SkerrySDR](https://github.com/2M0RGU/SkerrySDR-download/raw/main/SkerrySDR-Installer.exe)
@@ -69,6 +71,6 @@ It asks you to choose a password, sets SkerrySDR to start with the Pi, and tells
 
 ## Version
 
-Version 20261227.2045. SHA-256 of the installer: `c55882137a250791fe880f2678250b8eeb7218bf9146927ddc4e158f763bbea2`
+Version 20261228.1130. SHA-256 of the installer: `8d8367e70326affc30beda544963443c2acb4f4b07fed0bc11e5955ff8aa6478`
 
-New in this version: the time machine can now keep anything from 25 kHz to 1 MHz around the dial (Heard, Options, Cover).
+New in this version: a map of the repeaters you hear, an alert when a band opens, a 24-hour chart of busy channels, the DMR talker's name beside the frequency, and ship names on DSC calls (Ham, Heard map and Activity).
