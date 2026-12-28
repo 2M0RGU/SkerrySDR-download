@@ -52,7 +52,7 @@ An RTL-SDR dongle needs no driver, but it does need macOS 15 on an Apple chip, o
 - In the UK, check that you are entitled to listen before using the marine and aviation banks
 - Recording, memories and maps
 
-It only receives, apart from sending SSTV pictures through a connected amateur transceiver. The rules on what you may listen to differ between countries, so check yours.
+It only receives: it never transmits. The rules on what you may listen to differ between countries, so check yours.
 
 ## Thanks
 
@@ -71,6 +71,6 @@ It asks you to choose a password, sets SkerrySDR to start with the Pi, and tells
 
 ## Version
 
-Version 20261228.1300. SHA-256 of the installer: `b3b81f8a927271b52f924385520efa2341d976f1ffe9402ebf03eff9b7adabba`
+Version 20261228.1545. SHA-256 of the installer: `c3a77874f81a66be148c36342233d5d66595e01e96749a684bdc403fa8539232`
 
-New in this version: Team callout (under Marine) listens on channel 0 for your own team's five-tone callout and sounds the alarm. Calls for anyone else are never shown.
+New in this version: a tidy-up. SkerrySDR is now receive-only: SSTV sending and radio control have been taken out, along with an old, unused decoder. It also installs one package fewer.
