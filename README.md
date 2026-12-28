@@ -71,6 +71,6 @@ It asks you to choose a password, sets SkerrySDR to start with the Pi, and tells
 
 ## Version
 
-Version 20261228.1240. SHA-256 of the installer: `80a45534fa7daf5d771da1caee34ccb972ff3543df7bb06be3406e0224f1c27c`
+Version 20261228.1300. SHA-256 of the installer: `b3b81f8a927271b52f924385520efa2341d976f1ffe9402ebf03eff9b7adabba`
 
-New in this version: the time machine sorts each call into voice, digital, data or other, and shows only voice and digital to start with, with a squelch for weak ones (Heard, Options).
+New in this version: Team callout (under Marine) listens on channel 0 for your own team's five-tone callout and sounds the alarm. Calls for anyone else are never shown.
