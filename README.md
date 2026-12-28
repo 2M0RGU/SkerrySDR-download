@@ -71,6 +71,6 @@ It asks you to choose a password, sets SkerrySDR to start with the Pi, and tells
 
 ## Version
 
-Version 20261228.2000. SHA-256 of the installer: `807a4ef8cc59948f776a8780b43805ecaa778498d5328d3c536f4110f9816de8`
+Version 20261228.2300. SHA-256 of the installer: `350219b45484c4947c0f9c529a0193d4d5fd988cc9dfa75cfd19d27430d81077`
 
-New in this version: the third part of the engine rewrite (the DSD-FME link and the sound players). It works just as before, and the FM speech filter uses less of the computer. To go back to the earlier parts, untick Use the rewritten engine parts in Settings.
+New in this version: the fourth part of the engine rewrite (the local web server the window talks to). It works just as before. To go back to the earlier parts, untick Use the rewritten engine parts in Settings.
