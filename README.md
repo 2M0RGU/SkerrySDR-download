@@ -71,6 +71,6 @@ It asks you to choose a password, sets SkerrySDR to start with the Pi, and tells
 
 ## Version
 
-Version 20261228.1915. SHA-256 of the installer: `5d80ca5b89eff1faba59d8787eb3acfdf2220d434838664d9fbb0ae6e67d14b3`
+Version 20261228.2000. SHA-256 of the installer: `807a4ef8cc59948f776a8780b43805ecaa778498d5328d3c536f4110f9816de8`
 
-New in this version: the second part of the engine rewrite (the radio sources, IQ recording and playback, and the demo band). It works just as before. To go back to the earlier parts, untick Use the rewritten engine parts in Settings.
+New in this version: the third part of the engine rewrite (the DSD-FME link and the sound players). It works just as before, and the FM speech filter uses less of the computer. To go back to the earlier parts, untick Use the rewritten engine parts in Settings.
