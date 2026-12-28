@@ -71,6 +71,6 @@ It asks you to choose a password, sets SkerrySDR to start with the Pi, and tells
 
 ## Version
 
-Version 20261228.1545. SHA-256 of the installer: `c3a77874f81a66be148c36342233d5d66595e01e96749a684bdc403fa8539232`
+Version 20261228.1900. SHA-256 of the installer: `5eba1ee7eb0b809b4a1cf120f0cb8c58384c3c5c28ccf01dd66e975029abcddd`
 
-New in this version: a tidy-up. SkerrySDR is now receive-only: SSTV sending and radio control have been taken out, along with an old, unused decoder. It also installs one package fewer.
+New in this version: the first part of the engine rewrite (settings, DMR name lookups and the scanner). It works just as before, and DMR names from the downloaded list now always load. To go back to the earlier parts, untick Use the rewritten engine parts in Settings.
