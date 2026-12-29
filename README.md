@@ -73,6 +73,6 @@ It asks you to choose a password, sets SkerrySDR to start with the Pi, and tells
 
 ## Version
 
-Version 20261229.2030. SHA-256 of the installer: `cd6fd73d828859a307e4886782763c25f50fe92717781efdcacb6efdc9c85e67` (SkerrySDR IC-705: `ba40d851e6143f26e42e9500d499cb4ff0015a670c040c9947689786464d7635`)
+Version 20261229.2330. SHA-256 of the installer: `a6f07f61ceb5d733f8b60f783109383529df7b79ed766d2b740d86212d609b2a` (SkerrySDR IC-705: `3b6940b309e3ad08287d260d76f057012cfbe58d73fd2a8091ccb088b02b6787`)
 
-New in this version: the receiver's core is now its own code (start-up, settings changes, the receive loop and the tuner). It works just as before; Settings has a switch back to the earlier code.
+New in this version: ten of the decoders are now SkerrySDR's own code (POCSAG, ACARS, AIS, APRS, MeshCore, LoRa, RDS, FM stereo, FT8/FT4/WSPR handling and the digital-voice auto-detect). They decode exactly as before.
