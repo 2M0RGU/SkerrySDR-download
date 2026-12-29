@@ -71,6 +71,6 @@ It asks you to choose a password, sets SkerrySDR to start with the Pi, and tells
 
 ## Version
 
-Version 20261228.2300. SHA-256 of the installer: `350219b45484c4947c0f9c529a0193d4d5fd988cc9dfa75cfd19d27430d81077`
+Version 20261229.0845. SHA-256 of the installer: `d2e21426daf53f47e021c745ac6182e807eb45314606b942e7bceab38e526654`
 
-New in this version: the fourth part of the engine rewrite (the local web server the window talks to). It works just as before. To go back to the earlier parts, untick Use the rewritten engine parts in Settings.
+New in this version: the S-meter reads on the right scale on HF (S9 = −73 dBm), can be matched to your other radio (Settings, My other radio shows), and shows ≈ when an RTL-SDR's AGC makes the reading a guess.
