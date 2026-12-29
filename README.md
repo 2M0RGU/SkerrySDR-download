@@ -73,6 +73,6 @@ It asks you to choose a password, sets SkerrySDR to start with the Pi, and tells
 
 ## Version
 
-Version 20261229.1530. SHA-256 of the installer: `dc6856611438ee0967510874fa9b44453c34baaa8ce3a2f5df479c6448b546fb` (SkerrySDR IC-705: `6224f8e7e4c4d40caa9fc55d54ea00ad2134e68425cc131f35a9131328dd1fc3`)
+Version 20261229.1900. SHA-256 of the installer: `e9fc63e1bb4f43b0d63890d1dae10a925ce1e0f7c1f4204cd1c66e80d7b88106` (SkerrySDR IC-705: `6b882901e7e29bda9748ac3f6f7b6e453e45c06d8bf0142a8509e92ed197c4da`)
 
-New in this version: the next part of making the receiver's code its own (what it does with decoded aircraft, ships, radiosondes, TETRA, MPT1327, pager, MeshCore, APRS and SSTV data). It works just as before; Settings has a switch back to the earlier code.
+New in this version: more of the receiver's code made its own (the calls heard and their names, the radios, sample rates, S-meter calibration and recordings). It works just as before; Settings has a switch back to the earlier code.
