@@ -10,6 +10,8 @@ A radio receiver for Windows 10 and 11 (64-bit). It works with an RTL-SDR dongle
 
 ![SkerrySDR's main window](screenshot.png)
 
+**Have an Icom IC-705?** [Download SkerrySDR IC-705](https://github.com/2M0RGU/SkerrySDR-download/raw/main/SkerrySDR-IC705-Installer.exe): the same receiver with IC-705 control over Wi-Fi built in. It installs as its own program, with its own icon and settings, so it can sit beside the normal SkerrySDR. The first time it opens, it starts with the normal one's settings and memories, if you have it. Windows only for now.
+
 **On a Mac:** [download the Mac version](https://github.com/2M0RGU/SkerrySDR-download/raw/main/SkerrySDR-Mac.dmg). It is an early version, for macOS 13 or later, with an Apple or Intel chip. See [On a Mac](#on-a-mac).
 
 ## To install it on Windows
@@ -71,6 +73,6 @@ It asks you to choose a password, sets SkerrySDR to start with the Pi, and tells
 
 ## Version
 
-Version 20261229.1400. SHA-256 of the installer: `53df9e69b083a6053acf151cb0fcb58b64a00a04b94a2a43e8f6a299c9d1ff81`
+Version 20261229.1430. SHA-256 of the installer: `310baf66e26754e794e331245d9b70ac1a22ce028a11d99d39ac746a51f53b48` (SkerrySDR IC-705: `1ef5370aaffb5d686922c71295c6bf734271c4b38d660d6103a6810f38d618d5`)
 
-New in this version: IC-705 control over Wi-Fi (press IC-705 at the top). Tune it and SkerrySDR together, and use its mode, filter, preamp, attenuator, NB, NR, notch, AGC, AF, RF, squelch and band controls. Its audio and transmitting come next.
+New in this version: SkerrySDR and SkerrySDR IC-705 are now two programs. The IC-705 control (tuning together, and the 705's mode, filter, preamp, attenuator, NB, NR, notch, AGC, AF, RF, squelch and bands) is only in SkerrySDR IC-705; the normal SkerrySDR is as it was.
