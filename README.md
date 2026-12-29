@@ -71,6 +71,6 @@ It asks you to choose a password, sets SkerrySDR to start with the Pi, and tells
 
 ## Version
 
-Version 20261229.0845. SHA-256 of the installer: `d2e21426daf53f47e021c745ac6182e807eb45314606b942e7bceab38e526654`
+Version 20261229.1400. SHA-256 of the installer: `53df9e69b083a6053acf151cb0fcb58b64a00a04b94a2a43e8f6a299c9d1ff81`
 
-New in this version: the S-meter reads on the right scale on HF (S9 = −73 dBm), can be matched to your other radio (Settings, My other radio shows), and shows ≈ when an RTL-SDR's AGC makes the reading a guess.
+New in this version: IC-705 control over Wi-Fi (press IC-705 at the top). Tune it and SkerrySDR together, and use its mode, filter, preamp, attenuator, NB, NR, notch, AGC, AF, RF, squelch and band controls. Its audio and transmitting come next.
