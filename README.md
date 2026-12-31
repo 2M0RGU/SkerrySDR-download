@@ -73,6 +73,6 @@ It asks you to choose a password, sets SkerrySDR to start with the Pi, and tells
 
 ## Version
 
-Version 20261231.0725. SHA-256 of the installer: `0a8e9d2ce2cf6de44d72e2b9170382d5d851045c90ebfcdbd277ded3a55b6e53` (SkerrySDR IC-705: `f515af220b600280ccff48ca5c25bebdc0012422abb1a22fda794206d7a242ef`)
+Version 20261231.0815. SHA-256 of the installer: `e90e3d34c90c45f94dba534eafc78459f70780c08b5dbf89197e1b4f5499e0b9` (SkerrySDR IC-705: `468549c6caab47eb977bfbe3b6024997322ec0458de89cb7be0195de1a622451`)
 
-New in this version: the main window's code and styling are now SkerrySDR's own. It looks and works as before.
+New in this version: the old engine code is gone, so the program is smaller. It works as before.
