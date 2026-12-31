@@ -73,6 +73,6 @@ It asks you to choose a password, sets SkerrySDR to start with the Pi, and tells
 
 ## Version
 
-Version 20261230.1215. SHA-256 of the installer: `1f875d8927420f2da79a149748b29cdbf79cc22f2bc29b9f6b3597f33be98bb5` (SkerrySDR IC-705: `2ae85cd341dead9dad417013a567b45382227aa2399fb4b2992221c86472e777`)
+Version 20261231.0725. SHA-256 of the installer: `0a8e9d2ce2cf6de44d72e2b9170382d5d851045c90ebfcdbd277ded3a55b6e53` (SkerrySDR IC-705: `f515af220b600280ccff48ca5c25bebdc0012422abb1a22fda794206d7a242ef`)
 
-New in this version: the radio drivers (SDRplay, RTL-SDR, SpyServer), the receive chain, Mode ID, the RF fingerprint and the internet feeds are now SkerrySDR's own code. They work exactly as before.
+New in this version: the main window's code and styling are now SkerrySDR's own. It looks and works as before.
