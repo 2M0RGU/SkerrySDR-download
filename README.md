@@ -73,6 +73,6 @@ It asks you to choose a password, sets SkerrySDR to start with the Pi, and tells
 
 ## Version
 
-Version 20270101.1748. SHA-256 of the installer: `e2c324a0cba6da66c30c9698fa45e1ca3ccbe1ad822fa611ceeb4d6f1c41da25` (SkerrySDR IC-705: `9df2af6d9d237870faa17b84c2a0e8fb2037f50c1db8d7f1e087b5f66b15c1e9`)
+Version 20270101.2055. SHA-256 of the installer: `65f09b8d7533f649e283d30e0e25f1bcccbf36eddcc223f204562e4902cb24d1` (SkerrySDR IC-705: `299bdbf456aa083577ab5f1fe5711ca51fb2d14f8613e3cc1fe399e658a84c60`)
 
-New in this version: the window uses less processor power, and the waterfall no longer has a gap after the window has been minimised.
+New in this version: direction finding (experiment), under Tools. Two or three receivers well apart, plugged in or on SpyServers, plot where your amateur transmission came from. Treat it as rough.
