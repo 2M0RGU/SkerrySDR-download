@@ -73,6 +73,6 @@ It asks you to choose a password, sets SkerrySDR to start with the Pi, and tells
 
 ## Version
 
-Version 20261231.0815. SHA-256 of the installer: `e90e3d34c90c45f94dba534eafc78459f70780c08b5dbf89197e1b4f5499e0b9` (SkerrySDR IC-705: `468549c6caab47eb977bfbe3b6024997322ec0458de89cb7be0195de1a622451`)
+Version 20270101.1340. SHA-256 of the installer: `11ce7246b1839b02132b01ce65161a00077f4fe67d340dcfa25b2f9dc094eb20` (SkerrySDR IC-705: `60e7b104628c9e5ab7ea31d73d9c17a8665f9cb52fb116515262a40b411360e3`)
 
-New in this version: the old engine code is gone, so the program is smaller. It works as before.
+New in this version: on Windows, Settings has an Install DSD-FME button, which fetches it from its author's page on GitHub.
