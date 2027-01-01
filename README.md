@@ -73,6 +73,6 @@ It asks you to choose a password, sets SkerrySDR to start with the Pi, and tells
 
 ## Version
 
-Version 20270101.1416. SHA-256 of the installer: `a12ab0d8ef4eec6abd5ca936caab135c287407bcb704db8b86126221776e0342` (SkerrySDR IC-705: `f8e8ac454a1c3ce0da2943255c3f4814de4ee24d2117ea29f3aec45b92a4080c`)
+Version 20270101.1748. SHA-256 of the installer: `e2c324a0cba6da66c30c9698fa45e1ca3ccbe1ad822fa611ceeb4d6f1c41da25` (SkerrySDR IC-705: `9df2af6d9d237870faa17b84c2a0e8fb2037f50c1db8d7f1e087b5f66b15c1e9`)
 
-New in this version: Team callout takes up to 20 codes, keeps a dated list of when yours went off, and still matches when a page starts with one long tone.
+New in this version: the window uses less processor power, and the waterfall no longer has a gap after the window has been minimised.
