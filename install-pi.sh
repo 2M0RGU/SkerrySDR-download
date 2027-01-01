@@ -6,8 +6,8 @@
 set -euo pipefail
 
 FROM="https://github.com/2M0RGU/SkerrySDR-download/raw/main/SkerrySDR-Pi.tar.gz"
-SUM="439dfb5d4ee8c7549f083a4aba14af39becf021a5cd4c62671b8de66303e1e30"
-VERSION="20270101.1416"
+SUM="58468da7220c6dd276405cacd5253bbd123a8735dbebaa2d88cd51ce945eee6e"
+VERSION="20270101.1748"
 PLACE="$HOME/skerrysdr"
 DATA="$HOME/.local/share/skerrysdr"
 UNIT="/etc/systemd/system/skerrysdr.service"
