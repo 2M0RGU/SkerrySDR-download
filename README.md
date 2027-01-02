@@ -73,6 +73,6 @@ It asks you to choose a password, sets SkerrySDR to start with the Pi, and tells
 
 ## Version
 
-Version 20270101.2055. SHA-256 of the installer: `65f09b8d7533f649e283d30e0e25f1bcccbf36eddcc223f204562e4902cb24d1` (SkerrySDR IC-705: `299bdbf456aa083577ab5f1fe5711ca51fb2d14f8613e3cc1fe399e658a84c60`)
+Version 20270102.1415. SHA-256 of the installer: `ef6cc3532d741655dc7aca7d5da978e0e301c329cdcd935ab49c5f036f532028` (SkerrySDR IC-705: `2cf31b6df0ce0e305d3dceb7b1578eec32f3c1483c5017632b1ae3c41c6eeed1`)
 
-New in this version: direction finding (experiment), under Tools. Two or three receivers well apart, plugged in or on SpyServers, plot where your amateur transmission came from. Treat it as rough.
+New in this version: much less work for the computer, above all on Windows; ADS-B keeps up with an RTL-SDR and reads more of the weaker messages; airband memories are named on the spectrum; an Auto button for the squelch; and What's using the time, under Tools, for finding out why it runs slowly.
